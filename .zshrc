@@ -133,3 +133,5 @@ export PATH="$HOME/.local/bin:$PATH"
 export PATH="$HOME/Desktop/Scripts/.lock:$PATH"
 eval "$(dircolors -b ~/.dircolors)"
 export PATH="$HOME/.rustup/toolchains/nightly-x86_64-unknown-linux-gnu/bin:$PATH"
+
+export SSH_AUTH_SOCK="$XDG_RUNTIME_DIR/ssh-agent.socket"
